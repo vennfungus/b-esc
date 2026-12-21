@@ -1,3 +1,4 @@
 # Local env and cache
 .venv/
 .py[cod]
+__pycache__/

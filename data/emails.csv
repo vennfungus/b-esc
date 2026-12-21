@@ -1,0 +1,33 @@
+label,subject,body
+spam,You won a prize,Congratulations! You have won $1000. Click here to claim your free reward now
+ham,Meeting tomorrow,"Hi team, our project meeting is at 10am tomorrow. Please bring your status updates"
+spam,Urgent: verify your account,Your bank account is suspended. Verify your password immediately at this link
+ham,Invoice for March,Attached is the invoice for March services. Let me know if you have questions
+spam,Cheap meds online,"Buy discount pills without prescription. Limited offer, order now"
+ham,Lunch on Friday,Are you free for lunch on Friday? We could try the new noodle place
+spam,Free vacation,You are selected for a free holiday trip. Call now to claim
+ham,Code review request,Could you review my pull request before the release this afternoon
+spam,Make money fast,"Earn $5000 per week working from home. No experience needed, join today"
+ham,Quarterly report,The quarterly report draft is ready. Please send your comments by Thursday
+spam,Exclusive loan offer,Instant loan approved with no credit check. Apply now for cash
+ham,Family dinner,Mom is cooking dinner on Sunday. Can you bring some fruit
+spam,Claim your lottery,Your email won the international lottery. Send your bank details to receive funds
+ham,Interview schedule,Your interview is confirmed for Monday at 2pm in the main office
+spam,Hot deal today only,90% off luxury watches. Buy now before the offer expires
+ham,Class assignment,The assignment deadline has moved to next week. Submit it through the course portal
+spam,Crypto opportunity,"Double your bitcoin in 24 hours. Guaranteed returns, invest now"
+ham,Server maintenance,The server will be down for maintenance Saturday night. Save your work
+spam,Password expires,Your password expires today. Click the link to keep access to your mailbox
+ham,Flight itinerary,Here is the itinerary for our business trip. The flight leaves at 8am
+spam,Free iPhone,Claim your free iPhone by completing this short survey now
+ham,Happy birthday,Happy birthday! Hope you have a wonderful day with your family
+spam,Inheritance funds,I am a lawyer and you inherited millions. Reply with your personal information
+ham,Contract update,I updated the contract with the changes we discussed. Please check section three
+spam,Lose weight fast,Miracle pill burns fat without exercise. Order your free trial
+ham,Notes from today,Sharing the notes from today's discussion and the action items for each person
+spam,Casino bonus,Get 200 free spins and a huge casino bonus. Sign up now
+ham,Leave request,I would like to take two days of leave next month. Is that OK with the schedule
+spam,Package delivery failed,Pay a small fee to release your parcel. Click here urgently
+ham,Database migration,The migration finished successfully. Tests passed on the staging environment
+spam,Refund pending,You have a tax refund waiting. Submit your card number to claim it
+ham,Book recommendation,I finished the book you lent me and really enjoyed it. Thanks for sharing
